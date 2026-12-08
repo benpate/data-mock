@@ -39,7 +39,7 @@ func (collection Collection) Count(criteria exp.Expression, _ ...option.Option) 
 
 // Query is not implemented by the mock collection, and always returns an error.
 func (collection Collection) Query(_ any, _ exp.Expression, _ ...option.Option) error {
-	return derp.NotImplemented("data-mock.collection.Query", "Not implemented")
+	return derp.NotImplemented("data-mock.collection.Query", "Querying into a slice is not implemented")
 }
 
 // Iterator retrieves a group of records as an Iterator.
@@ -150,7 +150,7 @@ func (collection Collection) Delete(object data.Object, comment string) error {
 
 // HardDelete is not implemented by the mock collection, and always returns an error.
 func (collection Collection) HardDelete(criteria exp.Expression) error {
-	return derp.NotImplemented("data-mock.collection.HardDelete", "Not implemented", criteria)
+	return derp.NotImplemented("data-mock.collection.HardDelete", "Hard deletes are not implemented", criteria)
 }
 
 // getObjects retrieves the slice of objects for this collection from the server
