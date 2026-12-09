@@ -159,7 +159,7 @@ func TestErrors(t *testing.T) {
 		err := session.Collection("Person").Save(person, "ERROR: Testing error codes").(derp.Error)
 		require.NotNil(t, err)
 		require.Equal(t, 500, err.Code)
-		require.Equal(t, "data-mock.collection.Save", err.Location)
+		require.Equal(t, "data-mock.Collection.Save", err.Location)
 		require.Equal(t, "Synthetic Error", err.Message)
 	}
 }

@@ -95,7 +95,7 @@ func (collection Collection) Load(criteria exp.Expression, target data.Object, _
 // Save inserts a new record into the mock database, or updates an existing one.
 func (collection Collection) Save(object data.Object, comment string) error {
 
-	const location = "data-mock.collection.Save"
+	const location = "data-mock.Collection.Save"
 
 	// NILCHECK: Server cannot be nil
 	if collection.server == nil {
